@@ -29,7 +29,7 @@ A real-time multiplayer drawing application with integrated voice chat functiona
 
 ## Features
 
-âœ¨ **Core Functionality**
+:sparkles: **Core Functionality**
 - Real-time collaborative drawing canvas
 - Synchronized drawing across all connected clients
 - Pencil and eraser tools with customizable sizes
@@ -78,7 +78,7 @@ Before running the application, you need to install Java Development Kit (JDK) o
    - Click "Install" and wait for completion
 
 3. **Set Environment Variables**
-   - Right-click "This PC" â†’ Properties â†’ Advanced System Settings
+   - Right-click "This PC" → Properties → Advanced System Settings
    - Click "Environment Variables"
    - Under "System Variables", click "New"
    - Variable name: `JAVA_HOME`
@@ -307,11 +307,11 @@ Test the entire application on one computer to ensure everything works before tr
    - Server IP: `localhost`
 
 4. **Test Features**
-   - âœ… Draw on one client, verify it appears on the other
-   - âœ… Send chat messages between clients
-   - âœ… Click "Clear Canvas" and verify both canvases clear
-   - âœ… Try voice call between User1 and User2 (note: calling yourself won't work)
-   - âœ… Check ping values in both clients
+   - :white_check_mark: Draw on one client, verify it appears on the other
+   - :white_check_mark: Send chat messages between clients
+   - :white_check_mark: Click "Clear Canvas" and verify both canvases clear
+   - :white_check_mark: Try voice call between User1 and User2 (note: calling yourself won't work)
+   - :white_check_mark: Check ping values in both clients
 
 ![Single Device Testing](screenshots/single-device-test.png)
 
@@ -463,7 +463,7 @@ Test the application across different computers on your LAN.
 
 **Making a Call**
 1. Locate the user you want to call in the users list
-2. Click the phone icon (ðŸ“ž) next to their username
+2. Click the phone icon (:telephone_receiver:) next to their username
 3. Wait for the other user to accept or decline
 4. If accepted, the call window opens with "End Call" button
 
@@ -523,7 +523,7 @@ Solutions:
 3. Ensure all devices are on the same network
 4. Temporarily disable firewalls:
    - Windows: Windows Defender Firewall
-   - macOS: System Preferences â†’ Security & Privacy â†’ Firewall
+   - macOS: System Preferences → Security & Privacy → Firewall
    - Linux: `sudo ufw disable` (remember to re-enable)
 5. Check if port 1234 is available:
    ```bash
@@ -569,8 +569,8 @@ Solutions:
 
 Solutions:
 1. Check microphone permissions:
-   - Windows: Settings â†’ Privacy â†’ Microphone
-   - macOS: System Preferences â†’ Security & Privacy â†’ Microphone
+   - Windows: Settings → Privacy → Microphone
+   - macOS: System Preferences → Security & Privacy → Microphone
    - Linux: Check PulseAudio/ALSA settings
 2. Verify microphone is not muted
 3. Test microphone in other applications
@@ -638,7 +638,7 @@ netsh advfirewall firewall add rule name="LAN Pictionary" dir=in action=allow pr
 ```
 
 **macOS Firewall:**
-- System Preferences â†’ Security & Privacy â†’ Firewall â†’ Firewall Options
+- System Preferences → Security & Privacy → Firewall → Firewall Options
 - Add Java to allowed applications
 
 **Linux (UFW):**
@@ -692,4 +692,42 @@ Contributions are welcome! Here's how you can help:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-### Development
+### Development Ideas
+- Color picker for drawing
+- Adjustable brush size
+- Drawing shapes (circle, rectangle, line)
+- Undo/redo functionality
+- Save/load drawings
+- User authentication
+- Conference voice calls
+- Private chat messages
+- Drawing permissions (host controls)
+- Better mobile support
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## Support
+
+If you encounter issues or have questions:
+
+1. Check the [Troubleshooting](#troubleshooting) section
+2. Review [GitHub Issues](https://github.com/madesh405/LAN_Pictionary/issues)
+3. Create a new issue with:
+   - Detailed problem description
+   - Steps to reproduce
+   - System information (OS, Java version)
+   - Error messages/screenshots
+
+## Acknowledgments
+
+- Built with Java Swing
+- Inspired by classic Pictionary gameplay
+- Created for LAN party entertainment
+
+---
+
+**Enjoy drawing with friends!** :art: :telephone_receiver:
+
+For updates and more projects, visit [github.com/madesh405](https://github.com/madesh405)
